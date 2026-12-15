@@ -24,6 +24,10 @@ ICONS.update({
     "lazy": f'<svg {_I}><circle cx="24" cy="24" r="20"/><path d="M24 14v14M18 23l6 6 6-6M16 34h16"/></svg>',
     "trash": f'<svg {_I}><circle cx="24" cy="24" r="20"/><path d="M16 18h16M21 18v-3h6v3M18 18l1 15h10l1-15"/></svg>',
     "chart": f'<svg {_I}><circle cx="24" cy="24" r="20"/><path d="M15 33h18M18 33v-6M24 33v-11M30 33v-15"/></svg>',
+    "eye": f'<svg {_I}><circle cx="24" cy="24" r="20"/><path d="M11 24q13-13 26 0q-13 13-26 0z"/><circle cx="24" cy="24" r="4"/></svg>',
+    "sun": f'<svg {_I}><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="5"/><path d="M24 12v4M24 32v4M12 24h4M32 24h4M15.5 15.5l2.8 2.8M29.7 29.7l2.8 2.8M15.5 32.5l2.8-2.8M29.7 18.3l2.8-2.8"/></svg>',
+    "glasses": f'<svg {_I}><circle cx="24" cy="24" r="20"/><circle cx="17" cy="26" r="5"/><circle cx="31" cy="26" r="5"/><path d="M22 26h4M12 24l2-7M36 24l-2-7"/></svg>',
+    "law": f'<svg {_I}><circle cx="24" cy="24" r="20"/><path d="M28 15q-4-3-7 0q-2 3 2 5l3 1.5q4 2 2 5.5q-2 3-6 1M20 33q4 3 7 0q2-3-2-5"/></svg>',
 })
 def num_icon(n):
     return (f'<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="{A}" stroke-width="3"/>'
@@ -69,7 +73,45 @@ SCALE = f"""<svg viewBox="0 0 460 280" xmlns="http://www.w3.org/2000/svg">
   <!-- sweat drop -->
   <path d="M168 50q6 10 0 14q-6 -4 0 -14z" fill="#fff" opacity=".85"/>
 </svg>"""
-ILLUS = {"scale": SCALE}
+
+# --- mascot scene: character shouting through a crimson megaphone at a faint grey text card ---
+MEGAPHONE = f"""<svg viewBox="0 0 460 280" xmlns="http://www.w3.org/2000/svg">
+  <defs><clipPath id="hm"><circle cx="110" cy="72" r="38"/></clipPath></defs>
+  <ellipse cx="110" cy="262" rx="72" ry="9" fill="#000" opacity=".6"/>
+  <ellipse cx="382" cy="262" rx="66" ry="8" fill="#000" opacity=".55"/>
+  <!-- text card on a stand: faint grey "ahoj" (low contrast) -->
+  <path d="M382 226v30M358 256h48" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <rect x="322" y="112" width="120" height="116" rx="10" fill="#f2f2f2" stroke="#fff" stroke-width="4"/>
+  <text x="382" y="160" text-anchor="middle" font-family="Outfit" font-weight="500" font-size="28" fill="#d6d6d6">ahoj</text>
+  <path d="M338 184h88M338 200h64" stroke="#dedede" stroke-width="5" stroke-linecap="round"/>
+  <!-- sound waves -->
+  <path d="M258 66q16 24 0 48M276 54q24 36 0 72M294 42q32 48 0 96" fill="none" stroke="{A}" stroke-width="5" stroke-linecap="round"/>
+  <!-- legs + shoes (wide stance) -->
+  <path d="M98 202l-12 50M124 202l12 50" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M70 254h20M134 254h22" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <!-- torso -->
+  <rect x="72" y="116" width="76" height="90" rx="26" fill="#1e1e1e" stroke="#fff" stroke-width="5"/>
+  <path d="M110 124v44" stroke="{A}" stroke-width="4" stroke-linecap="round"/>
+  <!-- left arm on hip -->
+  <path d="M78 136L50 160L76 184" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="78" cy="186" r="9" fill="#fff"/>
+  <!-- right arm with elbow -->
+  <path d="M146 142L176 172L189 138" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- megaphone (crimson cone, dark handle) -->
+  <path d="M150 80L236 46L236 134L150 100Z" fill="{A}" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="236" cy="90" rx="10" ry="44" fill="#a8123a" stroke="#fff" stroke-width="3"/>
+  <rect x="138" y="78" width="16" height="24" rx="5" fill="#2a2a2a" stroke="#fff" stroke-width="3"/>
+  <rect x="182" y="108" width="14" height="42" rx="6" fill="#a8123a" stroke="#fff" stroke-width="3"/>
+  <circle cx="189" cy="134" r="9" fill="#fff"/>
+  <!-- head -->
+  <circle cx="110" cy="72" r="38" fill="#1e1e1e"/>
+  <g clip-path="url(#hm)"><path d="M68 32h90v24q-24 -12 -54 -2q-20 6 -36 4z" fill="#fff"/></g>
+  <circle cx="110" cy="72" r="38" fill="none" stroke="#fff" stroke-width="5"/>
+  <path d="M106 64l12 3M122 68l10 -3" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="114" cy="76" r="5" fill="#fff"/><circle cx="128" cy="76" r="5" fill="#fff"/>
+  <ellipse cx="132" cy="94" rx="5" ry="6" fill="#fff"/>
+</svg>"""
+ILLUS = {"scale": SCALE, "megaphone": MEGAPHONE}
 
 def items_html(items):
     out = []

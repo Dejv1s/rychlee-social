@@ -1,0 +1,148 @@
+{
+ "slides": [
+  {
+   "illustration": "megaphone",
+   "kicker": "ANALOGIE",
+   "headline": [
+    "Váš web",
+    "<em>šeptá</em>"
+   ],
+   "hsize": "l",
+   "sub": "Světle šedý text vypadá elegantně. Jenže ho spousta lidí prostě nepřečte.",
+   "top": 110,
+   "bottom": 290,
+   "align": "center",
+   "seed": 23
+  },
+  {
+   "kicker": "KOLIK WEBŮ ŠEPTÁ",
+   "big": "70&nbsp;%",
+   "headline": [
+    "webů nemá",
+    "<em>dost kontrastní</em> text"
+   ],
+   "hsize": "m",
+   "sub": "Test kontrastu v&nbsp;roce 2025 prošlo jen 30&nbsp;% webů, na mobilu i na počítači.",
+   "source": "HTTP Archive, Web Almanac 2025 (Accessibility)"
+  },
+  {
+   "kicker": "SKORO BEZE ZMĚNY",
+   "headline": [
+    "Šest let,",
+    "<em>pořád šeptá</em>"
+   ],
+   "hsize": "m",
+   "sub": "Kolik webů prošlo testem kontrastu.",
+   "bars": [
+    {
+     "label": "2019",
+     "v": 22,
+     "val": "22&nbsp;%"
+    },
+    {
+     "label": "2022",
+     "v": 23,
+     "val": "23&nbsp;%"
+    },
+    {
+     "label": "2024",
+     "v": 29,
+     "val": "29&nbsp;%"
+    },
+    {
+     "label": "2025",
+     "v": 30,
+     "val": "30&nbsp;%",
+     "hot": true
+    }
+   ],
+   "source": "HTTP Archive, Web Almanac 2024 a 2025 (Accessibility), mobil"
+  },
+  {
+   "kicker": "PRAVIDLO",
+   "big": "4,5&nbsp;:&nbsp;1",
+   "headline": [
+    "minimum pro",
+    "<em>běžný text</em>"
+   ],
+   "hsize": "m",
+   "sub": "Velkým nadpisům stačí 3&nbsp;:&nbsp;1. Tolik žádá úroveň AA podle WCAG.",
+   "source": "WCAG 2.2, kritérium 1.4.3 Kontrast (minimum)"
+  },
+  {
+   "kicker": "KOMU TO VADÍ",
+   "headline": [
+    "Šepot neslyší",
+    "<em>víc lidí</em>, než čekáte"
+   ],
+   "hsize": "m",
+   "items": [
+    {
+     "icon": "eye",
+     "text": "Starším čtenářům",
+     "small": "s věkem je kontrast čím dál důležitější"
+    },
+    {
+     "icon": "sun",
+     "text": "Komukoli na slunci",
+     "small": "displej mobilu venku bledne"
+    },
+    {
+     "icon": "glasses",
+     "text": "Kdo zrovna nemá brýle",
+     "small": "dočasné omezení má každý"
+    }
+   ],
+   "source": "HTTP Archive, Web Almanac 2024 (Accessibility)"
+  },
+  {
+   "kicker": "TEST NA MINUTU",
+   "headline": [
+    "Změřte si",
+    "<em>svůj web</em>"
+   ],
+   "hsize": "m",
+   "items": [
+    {
+     "icon": "num",
+     "text": "V Chrome klikněte pravým na šedý text a&nbsp;zvolte <em>Prozkoumat</em>"
+    },
+    {
+     "icon": "num",
+     "text": "V panelu Styles klikněte na čtvereček barvy u&nbsp;<em>color</em>"
+    },
+    {
+     "icon": "num",
+     "text": "Čtěte <em>Contrast ratio</em>. Pod 4,5 web šeptá."
+    }
+   ]
+  },
+  {
+   "kicker": "CO S TÍM",
+   "headline": [
+    "Ztmavte to,",
+    "<em>co se má číst</em>"
+   ],
+   "hsize": "m",
+   "items": [
+    {
+     "icon": "check",
+     "text": "Šedá #767676 na bílé ještě projde",
+     "small": "vyjde 4,54&nbsp;:&nbsp;1, světlejší už ne"
+    },
+    {
+     "icon": "cross",
+     "text": "Text přímo na fotce bez podkladu",
+     "small": "dejte pod něj tmavý přechod"
+    },
+    {
+     "icon": "law",
+     "text": "E-shopy hlídá i zákon",
+     "small": "přístupnost od 28.&nbsp;6.&nbsp;2025 (zákon č.&nbsp;424/2023&nbsp;Sb.)"
+    }
+   ],
+   "cta": "Kolik vám vyšlo u nejšedivějšího textu? Napište číslo do komentářů.",
+   "seed": 61
+  }
+ ]
+}
