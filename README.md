@@ -1,1 +1,1 @@
-# zyradesign-social
+# rychlee-social
