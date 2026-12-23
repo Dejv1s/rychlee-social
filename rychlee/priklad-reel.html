@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;background:#050505;color:#fff;font-family:Manrope;overflow:hidden;position:relative;-webkit-font-smoothing:antialiased}
+.a{position:absolute}
+#glow{left:-260px;top:100px;width:1600px;height:1400px;background:radial-gradient(closest-side,rgba(190,43,85,.6),rgba(150,20,60,.18) 55%,transparent)}
+.grid{inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:72px 72px;background-position:center;-webkit-mask-image:radial-gradient(70% 45% at 50% 42%,#000,transparent)}
+.orb{left:50%;top:780px;border-radius:50%;border:1.5px solid rgba(255,255,255,.12)}
+.logo{left:0;right:0;top:172px;text-align:center;font:800 54px/1.2 Archivo;font-stretch:125%;letter-spacing:-.05em}
+.logo i,.wm i{font-style:normal;color:#e0476f}
+.sc{inset:0;opacity:0}
+.h{left:60px;right:60px;text-align:center;font:800 84px/1.12 Archivo;font-stretch:120%;letter-spacing:-.045em}
+.h div{padding-bottom:.08em}
+.ac{background:linear-gradient(95deg,#ffc6d6,#ff7aa0 45%,#d63a68);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* mascot */
+.m{width:560px;height:560px}
+.m>img{position:absolute;inset:0;width:100%}
+.m .hat{inset:auto;width:38%;left:41%;top:-29%;transform:rotate(5deg)}
+.eye{position:absolute;top:40.6%;width:4.7%;aspect-ratio:1;margin:-2.35% 0 0 -2.35%;border-radius:50%;background:radial-gradient(circle at 50% 62%,#2a1d22 0,#0a0607 62%,#000 100%)}
+.eye b{position:absolute;left:24%;top:18%;width:34%;height:34%;border-radius:50%;background:#fff;opacity:.92}
+/* year */
+.yr{left:0;right:0;height:330px;text-align:center;font:800 330px/330px Archivo;font-stretch:125%;letter-spacing:-.06em;display:flex;justify-content:center}
+.yr span{display:block;background:linear-gradient(180deg,#fff 0,#ece8ec 45%,#8d8890 92%);-webkit-background-clip:text;background-clip:text;color:transparent;height:330px;padding-right:.05em;margin-right:-.05em}
+.roll{height:330px;overflow:hidden;padding-right:24px;margin-right:-24px}
+.roll>div{height:660px}
+.roll .n{background:linear-gradient(180deg,#ff9ab8 0,#d63a68 90%);-webkit-background-clip:text;background-clip:text}
+/* cards */
+.card{left:90px;width:900px;border-radius:44px;background:linear-gradient(180deg,#1d1519,#110c0f);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 0 0 1.5px rgba(255,255,255,.1),0 60px 110px rgba(0,0,0,.65)}
+.bar{height:84px;border-bottom:1.5px solid rgba(255,255,255,.1);display:flex;align-items:center;gap:14px;padding:0 34px}
+.bar i{width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.2)}.bar i:first-child{background:#e0476f}
+.bar u{margin-left:20px;flex:1;height:42px;border-radius:21px;background:rgba(255,255,255,.07);font:500 24px/42px Manrope;color:#a9a2aa;text-decoration:none;padding-left:24px}
+.view{height:636px;overflow:hidden;position:relative;border-radius:0 0 44px 44px}
+.pg{position:absolute;left:0;right:0;top:0}
+.b{background:rgba(255,255,255,.09);border-radius:14px}
+.ft{height:636px;background:#0a0709;border-top:1.5px solid rgba(255,255,255,.12);padding:60px 56px;position:relative}
+.ft .c{display:grid;grid-template-columns:1fr 1fr 1fr;gap:50px}
+.ft .c div{height:18px;margin-bottom:24px}
+.copy{position:absolute;left:56px;right:56px;bottom:96px;border-top:1.5px solid rgba(255,255,255,.12);padding-top:56px;font:600 62px/1.2 Manrope;letter-spacing:-.02em;color:#d9d3da}
+.copy b{position:relative;font-weight:800;color:#fff;margin:0 58px 0 46px}
+.sbar{position:absolute;right:14px;width:10px;height:120px;border-radius:5px;background:rgba(255,255,255,.35)}
+.row{display:flex;justify-content:space-between;font:600 46px/1 Manrope;color:#d9d3da;padding:38px 0;border-bottom:1.5px solid rgba(255,255,255,.1)}
+.row b{font-weight:800;color:#fff}
+.ct{font:800 58px/1 Archivo;font-stretch:120%;letter-spacing:-.04em;margin-bottom:26px}
+.note{left:140px;width:800px;border-radius:32px;background:linear-gradient(120deg,#ffe3ea,#ffb9cc);color:#3a0716;padding:44px 50px;font:700 44px/1.3 Manrope;box-shadow:0 50px 80px rgba(0,0,0,.6)}
+.note b{display:block;font:800 62px/1.15 Archivo;font-stretch:120%;letter-spacing:-.04em;margin-bottom:8px}
+.ck{display:flex;align-items:center;gap:36px;font:700 56px/1 Manrope;letter-spacing:-.02em;padding:42px 0;border-bottom:1.5px solid rgba(255,255,255,.1)}
+.ck:last-child{border:0}
+.ck svg{width:76px;height:76px;flex:none}
+.wm{left:0;right:0;text-align:center;font:800 190px/1.2 Archivo;font-stretch:125%;letter-spacing:-.06em}
+.vig{inset:0;background:radial-gradient(95% 75% at 50% 42%,transparent 55%,rgba(0,0,0,.7))}
+#dim{inset:0;background:#030203;opacity:0}
+.z{font:800 90px/1 Archivo;font-stretch:125%;color:#ff9ab8;opacity:0}
+</style></head><body>
+<div class="a" id="glow"></div><div class="a grid"></div>
+<div class="a orb" id="o1" style="width:900px;height:330px;margin:-165px 0 0 -450px"></div>
+<div class="a orb" id="o2" style="width:1180px;height:480px;margin:-240px 0 0 -590px;border-color:rgba(255,122,160,.18)"></div>
+<div class="a" id="dim"></div>
+<canvas class="a" id="fx" width="1080" height="1920" style="left:0;top:0"></canvas>
+<div class="a logo" id="logo">rychlee<i>.</i></div>
+
+<div class="a sc" id="s1">
+ <div class="a h" style="top:905px;font-size:92px" id="t1">Je rok</div>
+ <div class="a yr" style="top:1000px" id="yr"><span>202</span><div class="roll"><div id="roll"><span>6</span><span class="n">7</span></div></div></div>
+ <div class="a h ac" style="top:1345px;font-size:92px" id="t2">Ví to i váš web?</div>
+ <div class="a m" id="m1" style="left:290px;top:432px;width:500px;height:500px"><img src="assets/plysak-tvar.png"><img class="hat" src="assets/cepice-party.png"><i class="eye l" style="left:39.8%"><b></b></i><i class="eye r" style="left:57.8%"><b></b></i></div>
+</div>
+
+<div class="a sc" id="s2">
+ <div class="a h" style="top:300px"><div id="t3">Sjeďte úplně dolů,<br>do patičky.</div></div>
+ <div class="a card" style="top:560px" id="c2"><div class="bar"><i></i><i></i><i></i><u>www.vase-firma.cz</u></div>
+  <div class="view"><div class="pg" id="pg">
+   <div style="padding:56px;height:760px"><div class="b" style="width:560px;height:60px;margin-bottom:22px"></div><div class="b" style="width:420px;height:60px;margin-bottom:40px"></div><div class="b" style="width:240px;height:76px;border-radius:38px;background:#be2b55;margin-bottom:56px"></div><div class="b" style="height:330px;border-radius:26px"></div></div>
+   <div style="padding:0 56px;height:640px;display:grid;grid-template-columns:1fr 1fr;gap:30px"><div class="b" style="height:280px;border-radius:26px"></div><div class="b" style="height:280px;border-radius:26px"></div><div class="b" style="height:280px;border-radius:26px"></div><div class="b" style="height:280px;border-radius:26px"></div></div>
+   <div style="padding:0 56px;height:700px"><div class="b" style="width:460px;height:54px;margin-bottom:40px"></div><div class="b" style="height:22px;margin-bottom:24px"></div><div class="b" style="height:22px;margin-bottom:24px"></div><div class="b" style="height:22px;width:70%;margin-bottom:50px"></div><div class="b" style="height:340px;border-radius:26px"></div></div>
+   <div class="ft"><div class="c"><section><div class="b" style="width:70%;background:rgba(255,255,255,.28)"></div><div class="b"></div><div class="b" style="width:80%"></div></section><section><div class="b" style="width:60%;background:rgba(255,255,255,.28)"></div><div class="b"></div><div class="b" style="width:70%"></div></section><section><div class="b" style="width:75%;background:rgba(255,255,255,.28)"></div><div class="b" style="width:90%"></div><div class="b"></div></section></div>
+    <div class="copy">© <b>2026<svg id="ring" viewBox="0 0 240 130" style="position:absolute;left:-42px;top:-26px;width:236px;height:128px;overflow:visible"><path pathLength="100" stroke-dasharray="100" d="M40 100C-10 60 20 12 120 8s120 40 100 78-150 48-190 14" fill="none" stroke="#ff5c8a" stroke-width="8" stroke-linecap="round"/></svg></b> Vaše firma</div></div>
+  </div><div class="sbar" id="sb"></div></div></div>
+ <div class="a h ac" style="top:1318px" id="t4">Nesvítí tam loňský&nbsp;rok?</div>
+</div>
+
+<div class="a sc" id="s3">
+ <div class="a h" style="top:330px" id="t5">Pak otevírací doba.</div>
+ <div class="a card" style="top:500px;padding:60px 64px 40px" id="c3"><div class="ct">Otevírací doba</div>
+  <div class="row"><span>Po–Čt</span><b>8:00–17:00</b></div><div class="row"><span>Pátek</span><b>8:00–15:00</b></div><div class="row" style="border:0"><span>So–Ne</span><b>zavřeno</b></div></div>
+ <div class="a note" style="top:990px" id="n3"><b>Vánoční provoz</b>23.–31. 12. máme zavřeno</div>
+ <div class="a h ac" style="top:1275px" id="t6">Nevisí tam ještě ta&nbsp;vánoční?</div>
+</div>
+
+<div class="a sc" id="s4">
+ <div class="a h" style="top:330px" id="t7">A nakonec ceník.</div>
+ <div class="a card" style="top:500px;padding:60px 64px 40px" id="c4"><div class="ct" style="margin-bottom:12px">Ceník</div><div style="font:600 36px/1.4 Manrope;color:#a9a2aa;margin-bottom:14px">platný od 1. 1. <span id="py" style="position:relative;color:#ff8cae;font-weight:800">2026<i id="pl" style="position:absolute;left:-6px;right:-6px;bottom:-6px;height:5px;border-radius:3px;background:#ff5c8a;transform-origin:left"></i></span></div>
+  <div class="row"><span>Konzultace</span><b class="p">500 Kč</b></div><div class="row"><span>Servis</span><b class="p">1 200 Kč</b></div><div class="row" style="border:0"><span>Montáž</span><b class="p">2 900 Kč</b></div></div>
+ <div class="a h ac" style="top:1200px" id="t8">Platí ty ceny i&nbsp;letos?</div>
+</div>
+
+<div class="a sc" id="s5">
+ <div class="a m" id="m5" style="left:240px;top:330px;width:600px;height:600px"><img src="assets/plysak-spi.png"></div>
+ <div class="a z" id="z1" style="left:640px;top:450px">z</div><div class="a z" id="z2" style="left:715px;top:385px;font-size:120px">z</div>
+ <div class="a h" style="top:960px;font-size:72px" id="t9">Zákazník totiž nepozná,<br>jestli jste jen zapomněli,</div>
+ <div class="a h ac" style="top:1160px;font-size:88px" id="t10">nebo už<br>nefungujete.</div>
+</div>
+
+<div class="a sc" id="s6">
+ <div class="a h" style="top:330px" id="t11">Uložte si to <span id="t12">a&nbsp;projděte svůj web <span class="ac">ještě dnes.</span></span></div>
+ <div class="a card" style="top:800px;padding:26px 64px" id="c6">
+  <div class="ck"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#be2b55"/><path class="tk" pathLength="100" stroke-dasharray="100" d="M14 25l7 7 14-15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Rok v patičce</div>
+  <div class="ck"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#be2b55"/><path class="tk" pathLength="100" stroke-dasharray="100" d="M14 25l7 7 14-15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Otevírací doba</div>
+  <div class="ck"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#be2b55"/><path class="tk" pathLength="100" stroke-dasharray="100" d="M14 25l7 7 14-15" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Ceník</div></div>
+</div>
+
+<div class="a sc" id="s7">
+ <div class="a m" id="m7" style="left:230px;top:470px;width:620px;height:620px"><img src="assets/plysak-radost.png"><img class="hat" src="assets/cepice-party.png" style="left:46%;top:-24%;transform:rotate(33deg)"></div>
+ <div class="a h" style="top:1120px;font-size:112px">Šťastný<br><span class="ac">nový rok!</span></div>
+</div>
+<div class="a vig"></div>
+<script>
+// Jediný zdroj časování pro obraz i zvuk (render_reel.py si CFG přečte ze stránky).
+// vo: [od, do ve zdrojovém mp3, kam ve videu]; cuts: střihy (šum); pop: konfety; thud: dopad cedule; ticks: odškrtnutí; fire: ohňostroje
+window.CFG={dur:30.5,cover:3.9,vo:[[.05,3.85,.3],[5,9.75,4.55],[11,14.95,9.9],[16.2,19.65,14.5],[20.78,25.4,18.72],[26.24,30.84,23.98]],
+ cuts:[4.35,9.75,14.3,18.35,23.6,27.25],pop:[1.95],thud:[11.95],ticks:[25.05,25.55,26.05],fire:[27.3,27.75,28.35,28.95,29.4]};
+const $=i=>document.getElementById(i),cl=x=>x<0?0:x>1?1:x,out=x=>1-Math.pow(1-cl(x),3),io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},
+ back=x=>{x=cl(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const S=[['s1',0,4.35],['s2',4.35,9.75],['s3',9.75,14.3],['s4',14.3,18.35],['s5',18.35,23.6],['s6',23.6,27.25],['s7',27.25,99]];
+function pop(id,t,at,d=70){const v=out((t-at)/.45),e=$(id);e.style.opacity=v;e.style.transform=`translateY(${(1-v)*d}px)`}
+function card(id,t,at){const v=out((t-at)/.6),e=$(id);e.style.opacity=v;e.style.transform=`perspective(1600px) translateY(${(1-v)*160}px) rotateX(${(1-v)*22+Math.sin(t*.9)*1.2}deg) rotateY(${Math.sin(t*.7)*2.2}deg)`}
+function rnd(a){return()=>(a=(a*16807)%2147483647)/2147483647}
+// confetti + fireworks on one canvas, deterministic in t
+const C=['#ff7aa0','#be2b55','#ffffff','#ffc6d6','#e0476f'];
+function confetti(g,t,t0,n,seed,x0,y0){const T=t-t0;if(T<0||T>4)return;const R=rnd(seed);
+ for(let i=0;i<n;i++){const a=-Math.PI/2+(R()-.5)*2.6,s=500+R()*1100,w=10+R()*14,h=16+R()*18,sp=(R()-.5)*14,c=C[R()*5|0],k=1.7;
+  const q=(1-Math.exp(-k*T))/k,x=x0+Math.cos(a)*s*q+Math.sin(T*3+i)*14,y=y0+Math.sin(a)*s*q+150*T*T;
+  g.save();g.globalAlpha=cl((2.1-T)/.9);g.translate(x,y);g.rotate(sp*T);g.scale(1,Math.cos(T*6+i));g.fillStyle=c;g.beginPath();g.roundRect(-w/2,-h/2,w,h,4);g.fill();g.restore()}}
+function fire(g,t,t0,x,y,seed,rad){const T=t-t0;if(T<0||T>1.9)return;const R=rnd(seed),q=1-Math.exp(-3.2*T);
+ for(let i=0;i<46;i++){const a=i/46*6.283+R()*.1,r=rad*(.55+R()*.45),x1=x+Math.cos(a)*r*q,y1=y+Math.sin(a)*r*q+60*T*T,p=1-Math.exp(-3.2*Math.max(0,T-.16));
+  g.globalAlpha=cl((1.8-T)/1.1);g.strokeStyle=C[i%4==0?2:i%3];g.lineWidth=5;g.lineCap='round';g.beginPath();g.moveTo(x+Math.cos(a)*r*p,y+Math.sin(a)*r*p+60*T*T);g.lineTo(x1,y1);g.stroke()}g.globalAlpha=1}
+const D=(()=>{const R=rnd(77);return [...Array(60)].map(()=>[R()*1080,R()*1920,1+R()*3,R()*6,.15+R()*.4])})();
+window.render=t=>{
+ for(const[id,a,b]of S){const e=$(id),on=t>=a-.02&&t<b;e.style.display=on?'':'none';if(!on)continue;
+  const o=b>50?0:io((t-(b-.28))/.28),i=a==0?1:cl((t-a)/.2);e.style.opacity=i*(1-o);e.style.transform=`translateY(${-o*90}px) scale(${1-o*.03})`}
+ // background drifts per scene
+ const sl=cl((t-18.35)/.8)*(1-cl((t-23.5)/.5));
+ $('glow').style.transform=`translate(${Math.sin(t*.45)*90}px,${Math.cos(t*.38)*110}px) scale(${1+Math.sin(t*1.3)*.03})`;
+ $('dim').style.opacity=sl*.62;
+ $('o1').style.transform=`rotate(${-14+Math.sin(t*.3)*5}deg)`;$('o2').style.transform=`rotate(${-14-Math.sin(t*.25)*6}deg)`;
+ const g=$('fx').getContext('2d');g.clearRect(0,0,1080,1920);
+ for(const[x,y,r,p,al]of D){g.globalAlpha=al*(.6+.4*Math.sin(t*1.5+p));g.fillStyle='#ffd9e3';g.beginPath();g.arc((x+Math.sin(t*.3+p)*20),(y-t*14*r/2+3840)%1920,r,0,7);g.fill()}g.globalAlpha=1;
+ confetti(g,t,1.95,90,5,540,900);
+ for(const[a,x,y,s,r]of[[27.3,200,420,3,250],[27.75,880,560,9,290],[28.35,190,1590,21,210],[28.95,170,840,33,240],[29.4,900,380,41,260]])fire(g,t,a,x,y,s,r);
+ confetti(g,t,27.45,80,15,540,1150);
+ // s1: mascot, year flip on "sedm"
+ {const f=1.72,k=back((t-f)/.42);$('roll').style.transform=`translateY(${-330*k}px)`;
+  pop('t2',t,2.62);
+  const j=t>f?Math.exp(-(t-f)*3)*Math.abs(Math.sin((t-f)*8)):0,m=$('m1');
+  m.style.transform=`translateY(${-j*45+Math.sin(t*2)*7}px) rotate(${Math.sin(t*1.7)*3}deg) scale(${1+j*.04},${1-j*.02})`;
+  const bl=[.9,2.5,3.7].reduce((v,b)=>Math.max(v,1-Math.abs(t-b)/.09),0),lx=t<1.5?0:t<2.5?0:Math.sin((t-2.5)*2.2)*22,ly=t<2.3?38:-6;
+  m.querySelectorAll('.eye').forEach(e=>e.style.transform=`translate(${lx}%,${ly}%) scaleY(${1-cl(bl)*.88})`)}
+ // s2: scroll to footer
+ {const A=4.7;pop('t3',t,4.45);card('c2',t,4.4);const y=2100*io((t-5.0)/2.0);$('pg').style.transform=`translateY(${-y}px)`;$('sb').style.top=16+y/2100*484+'px';
+  pop('t4',t,7.5);$('ring').firstChild.style.strokeDashoffset=100*(1-io((t-7.95)/.6));$('ring').style.opacity=t>7.95?1:0}
+ {pop('t5',t,9.85);card('c3',t,9.85);pop('t6',t,11.92);const v=back((t-11.9)/.5),e=$('n3');e.style.opacity=cl((t-11.9)/.15);e.style.transform=`translateY(${(1-v)*-200}px) rotate(${-4+(1-v)*14+Math.sin(t*2.4)*.8}deg)`}
+ {pop('t7',t,14.4);card('c4',t,14.4);pop('t8',t,16.4);$('pl').style.transform=`scaleX(${io((t-16.4)/.5)})`}
+ {pop('t9',t,18.7);pop('t10',t,21.85);const m=$('m5');m.style.transform=`translateY(${Math.sin(t*1.5)*10}px) rotate(${Math.sin(t*.9)*2}deg) scale(${1+Math.sin(t*1.5)*.012})`;
+  [['z1',0],['z2',.9]].forEach(([i,o])=>{const p=((t-18.8-o)%2+2)%2/2;$(i).style.opacity=t>18.8+o?Math.sin(p*3.14)*.9:0;$(i).style.transform=`translate(${p*40}px,${-p*70}px) rotate(${p*16}deg)`})}
+ {pop('t11',t,23.75);$('t12').style.opacity=out((t-24.9)/.4);card('c6',t,24.2);document.querySelectorAll('.tk').forEach((e,k)=>{const v=io((t-25-k*.5)/.35);e.style.strokeDashoffset=100*(1-v);e.style.opacity=v>0?1:0;const c=e.previousElementSibling;c.style.opacity=.25+.75*v})}
+ {const v=back((t-27.25)/.6),m=$('m7');m.style.transform=`translateY(${(1-v)*260-Math.abs(Math.sin((t-27.25)*3.2))*34*Math.exp(-(t-27.25)*.4)}px) rotate(${Math.sin(t*2.2)*4}deg)`}
+};
+</script></body></html>

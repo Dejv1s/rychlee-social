@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"><style>
+/* Ukázka stavebních prvků karuselu. Téma „Doom“ už vyšlo, neopakovat. */
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#050505}
+.slide .glow{width:1500px;height:1250px}.slide .grid{inset:0}
+.top{left:72px;right:72px;top:60px;display:flex;justify-content:space-between;align-items:center}
+.pg{font:600 30px/1 Manrope;color:#a39ca4}
+.body{left:72px;right:72px;top:170px;bottom:150px;display:flex;flex-direction:column;justify-content:center;gap:44px}
+h2{font-size:92px}.sub{font:500 42px/1.4 Manrope;color:#d6cfd7}
+.src{left:72px;right:72px;bottom:66px;font:500 26px/1.3 Manrope;color:#a39ca4}
+.big{font:800 270px/1 Archivo;font-stretch:125%;letter-spacing:-.06em}
+.row{display:flex;align-items:center;gap:36px;padding:38px 48px;border-bottom:1.5px solid rgba(255,255,255,.1);font:700 44px/1.25 Manrope;letter-spacing:-.02em}
+.row:last-child{border:0}.row img{width:92px;height:92px;object-fit:contain;flex:none}.row small{display:block;font:500 32px/1.35 Manrope;color:#b8b0b9;letter-spacing:0}
+.n{width:76px;flex:none;text-align:center;font:800 76px/1 Archivo;font-stretch:120%}
+.bar{height:112px;border-radius:26px;display:flex;align-items:center;justify-content:flex-end;padding:0 32px;font:800 44px/1 Archivo;font-stretch:115%;background:#2c2429;margin-top:14px}
+.bar.hot{background:linear-gradient(95deg,#be2b55,#ff7aa0)}
+</style></head><body>
+<section class="slide"><div class="a glow" style="left:-210px;top:-60px"></div><div class="a grid"></div>
+ <div class="a orb" style="width:900px;height:330px;left:90px;top:440px;transform:rotate(-14deg)"></div>
+ <div class="a top"><div class="logo">rychlee<i>.</i></div><div class="pg">1 / 5</div></div>
+ <img class="a" src="assets/plysak-beh.png" style="width:600px;left:200px;top:190px;filter:drop-shadow(0 40px 40px rgba(60,0,20,.7))"><img class="a" src="assets/ico-stopwatch.png" style="width:150px;left:830px;top:300px;transform:rotate(12deg)"><img class="a" src="assets/ico-browser.png" style="width:180px;left:80px;top:560px;transform:rotate(-10deg)">
+ <div class="a d" style="left:60px;right:60px;top:860px;text-align:center;font-size:104px">Váš web váží<br><span class="ac">víc než Doom</span></div>
+ <div class="a sub" style="left:110px;right:110px;top:1130px;text-align:center">Celá hra z roku 1993 měla kolem 2,4&nbsp;MB.</div></section>
+
+<section class="slide"><div class="a glow" style="left:300px;top:200px"></div><div class="a top"><div class="logo">rychlee<i>.</i></div><div class="pg">2 / 5</div></div>
+ <div class="a body"><div class="big steel">2&nbsp;MB+</div><h2 class="d">váží jedna obyčejná <span class="ac">úvodní stránka</span></h2><div class="sub">Tolik má v roce 2025 medián domovské stránky na mobilu.</div></div>
+ <div class="a src">Zdroj: HTTP Archive, Web Almanac 2025</div></section>
+
+<section class="slide"><div class="a glow" style="left:-700px;top:300px"></div><div class="a top"><div class="logo">rychlee<i>.</i></div><div class="pg">3 / 5</div></div>
+ <div class="a body"><h2 class="d">Za deset let <span class="ac">skoro&nbsp;3× těžší</span></h2><div><div class="sub">2015</div><div class="bar" style="width:36%">845 KB</div><div class="sub" style="margin-top:34px">2025</div><div class="bar hot">2 362 KB</div></div></div>
+ <div class="a src">Medián mobilní domovské stránky. Zdroj: HTTP Archive, Web Almanac 2025</div></section>
+
+<section class="slide"><div class="a glow" style="left:200px;top:-500px"></div><div class="a top"><div class="logo">rychlee<i>.</i></div><div class="pg">4 / 5</div></div>
+ <div class="a body"><h2 class="d">Zvažte si <span class="ac">svůj&nbsp;web</span></h2><div class="card"><div class="row"><div class="n ac">1</div><div>Otevřete web v Chrome a&nbsp;zmáčkněte F12</div></div><div class="row"><div class="n ac">2</div><div>Záložka Network<small>zaškrtněte Disable cache</small></div></div><div class="row"><div class="n ac">3</div><div>Obnovte stránku<small>dole čtěte číslo u „transferred“</small></div></div></div></div></section>
+
+<section class="slide"><div class="a glow" style="left:-210px;top:100px"></div><div class="a grid"></div><div class="a top"><div class="logo">rychlee<i>.</i></div><div class="pg">5 / 5</div></div>
+ <div class="a body" style="gap:36px"><h2 class="d">Co s tím</h2><div class="card"><div class="row"><img src="assets/ico-browser.png"><div>Obrázky ve WebP nebo AVIF<small>v rozměru, v jakém se zobrazí</small></div></div><div class="row"><img src="assets/ico-code.png"><div>Pryč se skripty navíc<small>staré pixely a slidery</small></div></div></div><h2 class="d ac" style="font-size:74px">Kolik vyšlo vám? Napište do komentářů.</h2></div></section>
+</body></html>

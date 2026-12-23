@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="cs"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"><style>*{box-sizing:border-box;margin:0;padding:0}
+body{height:1350px;background:#050505;color:#fff;overflow:hidden;position:relative;-webkit-font-smoothing:antialiased}
+.a{position:absolute}.c{left:0;right:0;text-align:center}
+.glow{left:50%;top:560px;width:1500px;height:1250px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(190,43,85,.66),rgba(150,20,60,.2) 55%,transparent)}
+.grid{inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:72px 72px;background-position:center;-webkit-mask-image:radial-gradient(60% 45% at 50% 45%,#000,transparent)}
+.orb{left:50%;top:590px;border-radius:50%;border:1.5px solid rgba(255,255,255,.13);transform:translate(-50%,-50%) rotate(-14deg)}
+.logo{top:58px;font:800 50px/1.2 Archivo;font-stretch:125%;letter-spacing:-.05em}.logo i{font-style:normal;color:#e0476f}
+.y{top:690px;font:800 350px/350px Archivo;font-stretch:125%;letter-spacing:-.06em;padding-right:.06em}
+.y span{background:linear-gradient(180deg,#fff 0,#ece8ec 45%,#8d8890 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.y .n{background-image:linear-gradient(180deg,#ff9ab8 12%,#d63a68 88%);padding-right:.06em;margin-right:-.06em}
+.t{top:1066px;font:800 74px/1.14 Archivo;font-stretch:122%;letter-spacing:-.045em}
+.s{top:1256px;font:600 36px/1.3 Manrope;color:#c9c1ca}
+.m{left:calc(50% - 245px);top:281px;width:490px;height:490px;transform:rotate(-3deg)}
+.m .b{position:absolute;inset:0;width:100%;filter:drop-shadow(0 40px 40px rgba(60,0,20,.7))}
+.m .hat{position:absolute;width:47%;left:35%;top:-33.7%;transform-origin:50% 88%;transform:rotate(29deg);filter:drop-shadow(0 7px 5px rgba(50,0,16,.55))}
+.vig{inset:0;background:radial-gradient(95% 80% at 50% 45%,transparent 60%,rgba(0,0,0,.65))}
+</style></head><body>
+<div class="a glow"></div><div class="a grid"></div>
+<div class="a orb" style="width:900px;height:330px"></div><div class="a orb" style="width:1160px;height:480px;border-color:rgba(255,122,160,.2)"></div>
+<canvas class="a" id="fx" style="left:0;top:0"></canvas>
+<div class="a c logo">rychlee<i>.</i></div>
+<div class="a c y"><span>202</span><span class="n">7</span></div>
+<div class="a m"><img class="b" src="assets/plysak-radost.png"><img class="hat" src="assets/cepice-party.png"></div>
+<div class="a c t">Všechno nejlepší<br>do nového roku!</div>
+<div class="a c s">rychlee team</div>
+<div class="a vig"></div>
+<script>
+const rnd=a=>()=>(a=(a*16807)%2147483647)/2147483647,C=['#ff7aa0','#be2b55','#fff','#ffc6d6','#e0476f'];
+const W=innerWidth,c=document.getElementById('fx'),K=2;c.width=W*K;c.height=1350*K;c.style.width=W+'px';const g=c.getContext('2d');g.scale(K,K);
+function fire(x,y,r,s){const R=rnd(s),n=54;const q=g.createRadialGradient(x,y,0,x,y,r*1.15);q.addColorStop(0,'rgba(255,122,160,.3)');q.addColorStop(1,'rgba(255,122,160,0)');g.fillStyle=q;g.fillRect(x-r*1.2,y-r*1.2,r*2.4,r*2.4);
+ for(let i=0;i<n;i++){const a=i/n*6.283+R()*.08,o=r*(i%2?.62+R()*.12:.88+R()*.14),p=o*(.38+R()*.12),x1=x+Math.cos(a)*o,y1=y+Math.sin(a)*o+o*o/r*.05,x0=x+Math.cos(a)*p,y0=y+Math.sin(a)*p,col=C[i%4==0?2:i%3];
+  const l=g.createLinearGradient(x0,y0,x1,y1);l.addColorStop(0,'rgba(255,122,160,0)');l.addColorStop(1,col);g.strokeStyle=l;g.lineWidth=3.6;g.lineCap='round';g.beginPath();g.moveTo(x0,y0);g.lineTo(x1,y1);g.stroke();g.fillStyle=col;g.beginPath();g.arc(x1,y1,3.8,0,7);g.fill()}}
+fire(W*.17,300,165,3);fire(W*.86,235,135,9);fire(W*.885,545,92,21);fire(W*.105,585,78,33);
+const R=rnd(41);for(let i=0;i<120;i++){const x=R()*W,y=90+R()*1010,w=9+R()*12,h=14+R()*16,a=R()*6,f=.3+R()*.7;
+ if(y>690&&x>W/2-505&&x<W/2+505)continue;if(y<150&&Math.abs(x-W/2)<170)continue;g.save();g.globalAlpha=.55+R()*.45;g.translate(x,y);g.rotate(a);g.scale(1,f);g.fillStyle=C[i%5];g.beginPath();g.roundRect(-w/2,-h/2,w,h,3.5);g.fill();g.restore()}
+</script></body></html>
