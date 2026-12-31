@@ -1,4 +1,4 @@
-# PF 2027 (schválil Dejv 23. 12. 2026), vydat 1. 1. 2027 v 10:43
+# PF 2027 (schválil Dejv 23. 12. 2026), VYDÁNO 31. 12. 2026, znovu nevydávat
 
 Obrázky: ig.jpg (Instagram, Facebook), li.jpg (LinkedIn, firemní stránka).
 
